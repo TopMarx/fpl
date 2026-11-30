@@ -120,14 +120,25 @@ gw,11,8,369,611922,Rio Ngumoha,MID,13,False
 gw,11,9,601,611917,Luca Williams-Barnett,MID,13,False
 gw,11,10,295,169432,Oli McBurnie,FWD,13,False
 gw,11,11,222,247412,Jørgen Strand Larsen,FWD,10,False
-season,,1,1,154561,David Raya Martín,GK,61,False
-season,,2,115,465730,Maxim De Cuyper,DEF,76,True
-season,,3,504,610799,Luka Vušković,DEF,70,False
-season,,4,4,226597,Gabriel Magalhães,DEF,67,False
-season,,5,112,469142,Jan Paul van Hecke,DEF,63,False
-season,,6,330,226182,Jayden Bogle,DEF,62,False
-season,,7,124,60307,Pascal Groß,MID,74,False
-season,,8,68,201658,Marcus Tavernier,MID,66,False
-season,,9,411,223094,Erling Haaland,FWD,72,False
-season,,10,79,444102,Evanilson,FWD,67,False
-season,,11,379,219168,Alexander Isak,FWD,66,False
+gw,12,1,567,470551,Lukás Hornícek,GK,11,False
+gw,12,2,87,191866,Kristoffer Ajer,DEF,14,False
+gw,12,3,331,243526,Gabriel Gudmundsson,DEF,11,False
+gw,12,4,502,122798,Andrew Robertson,DEF,11,False
+gw,12,5,339,180135,Sean Longstaff,MID,19,True
+gw,12,6,515,172780,James Maddison,MID,16,False
+gw,12,7,95,533463,Dango Ouattara,MID,14,False
+gw,12,8,290,243413,Regan Slater,MID,13,False
+gw,12,9,480,222531,Morgan Gibbs-White,MID,13,False
+gw,12,10,108,75115,Callum Wilson,FWD,12,False
+gw,12,11,170,503037,Emmanuel Emegha,FWD,12,False
+season,,1,385,432720,James Trafford,GK,63,False
+season,,2,115,465730,Maxim De Cuyper,DEF,78,False
+season,,3,504,610799,Luka Vušković,DEF,71,False
+season,,4,112,469142,Jan Paul van Hecke,DEF,70,False
+season,,5,4,226597,Gabriel Magalhães,DEF,68,False
+season,,6,68,201658,Marcus Tavernier,MID,76,False
+season,,7,124,60307,Pascal Groß,MID,76,False
+season,,8,366,494595,Florian Wirtz,MID,67,False
+season,,9,411,223094,Erling Haaland,FWD,81,True
+season,,10,79,444102,Evanilson,FWD,74,False
+season,,11,379,219168,Alexander Isak,FWD,68,False

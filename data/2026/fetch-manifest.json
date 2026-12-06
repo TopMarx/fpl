@@ -1,12 +1,12 @@
 {
   "season": 2026,
-  "fetch_type": "none",
-  "last_run": "2026-12-05T02:30:57.269610+00:00",
-  "current_gw": 13,
-  "expected_count": 677,
-  "fetched_count": 677,
+  "fetch_type": "active_gw",
+  "last_run": "2026-12-06T02:43:33.728354+00:00",
+  "current_gw": 14,
+  "expected_count": 486,
+  "fetched_count": 486,
   "failed_ids": [],
   "completed": true,
   "last_closed_gw": 13,
-  "reason": "GW13 closure already recorded"
+  "event_status": "provisional points on 2026-12-05 (final data checks pending \u2014 stats may still change)"
 }

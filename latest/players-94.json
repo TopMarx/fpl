@@ -2,7 +2,7 @@
   "team_opta_id": 94,
   "team_name": "Brentford",
   "season": 2026,
-  "generated_at": "2026-12-06T02:43:35.448152+00:00",
+  "generated_at": "2026-12-07T02:48:27.835013+00:00",
   "players": [
     {
       "fpl_id": 87,
@@ -2621,9 +2621,9 @@
           "threat": "0.0",
           "ict_index": "0.0",
           "clearances_blocks_interceptions": 1,
-          "recoveries": 6,
+          "recoveries": 7,
           "tackles": 0,
-          "defensive_contribution": 7,
+          "defensive_contribution": 8,
           "starts": 1,
           "value": 52,
           "transfers_balance": -21,

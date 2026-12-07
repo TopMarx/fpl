@@ -142,14 +142,25 @@ gw,13,8,366,494595,Florian Wirtz,MID,10,False
 gw,13,9,183,480457,Jack Rudoni,MID,10,False
 gw,13,10,95,533463,Dango Ouattara,MID,10,False
 gw,13,11,194,230730,Brandon Thomas-Asante,FWD,13,False
-season,,1,109,489639,Bart Verbruggen,GK,71,False
-season,,2,115,465730,Maxim De Cuyper,DEF,83,False
-season,,3,504,610799,Luka Vušković,DEF,76,False
-season,,4,4,226597,Gabriel Magalhães,DEF,70,False
-season,,5,124,60307,Pascal Groß,MID,79,False
-season,,6,366,494595,Florian Wirtz,MID,77,False
-season,,7,68,201658,Marcus Tavernier,MID,77,False
-season,,8,453,201666,Harvey Barnes,MID,75,False
-season,,9,411,223094,Erling Haaland,FWD,89,True
-season,,10,79,444102,Evanilson,FWD,76,False
-season,,11,379,219168,Alexander Isak,FWD,70,False
+gw,14,1,572,473284,Konstantinos Tzolakis,GK,11,False
+gw,14,2,534,487676,Trai Hume,DEF,14,False
+gw,14,3,472,575476,Murillo,DEF,11,False
+gw,14,4,387,472769,Nico O'Reilly,DEF,11,False
+gw,14,5,426,141746,Bruno Fernandes,MID,16,True
+gw,14,6,159,486672,Moisés Caicedo,MID,16,False
+gw,14,7,428,430871,Matheus Cunha,MID,14,False
+gw,14,8,211,488024,Yéremy Pino Santos,MID,12,False
+gw,14,9,236,215413,Kiernan Dewsbury-Hall,MID,10,False
+gw,14,10,223,231747,Jean-Philippe Mateta,FWD,13,False
+gw,14,11,346,177815,Dominic Calvert-Lewin,FWD,13,False
+season,,1,109,489639,Bart Verbruggen,GK,80,False
+season,,2,115,465730,Maxim De Cuyper,DEF,89,False
+season,,3,504,610799,Luka Vušković,DEF,85,False
+season,,4,4,226597,Gabriel Magalhães,DEF,80,False
+season,,5,124,60307,Pascal Groß,MID,82,False
+season,,6,366,494595,Florian Wirtz,MID,79,False
+season,,7,68,201658,Marcus Tavernier,MID,79,False
+season,,8,453,201666,Harvey Barnes,MID,77,False
+season,,9,411,223094,Erling Haaland,FWD,95,True
+season,,10,79,444102,Evanilson,FWD,78,False
+season,,11,379,219168,Alexander Isak,FWD,72,False

@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-04T12:48:01.846377+00:00",
+  "generated_at": "2026-12-07T12:48:06.697228+00:00",
   "players": [
     {
       "fpl_id": 337,
@@ -10965,6 +10965,75 @@
           "tackles": 35,
           "defensive_contribution": 265,
           "starts": 31
+        }
+      ]
+    },
+    {
+      "fpl_id": 678,
+      "opta_id": 462491,
+      "first_name": "Luke",
+      "second_name": "Chambers",
+      "web_name": "Chambers",
+      "known_name": "",
+      "position": "DEF",
+      "history_past": [
+        {
+          "season_name": "2022/23",
+          "element_code": 462491,
+          "start_cost": 40,
+          "end_cost": 40,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "bonus": 0,
+          "bps": 0,
+          "influence": "0.0",
+          "creativity": "0.0",
+          "threat": "0.0",
+          "ict_index": "0.0",
+          "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "tackles": 0,
+          "defensive_contribution": 0,
+          "starts": 0
+        },
+        {
+          "season_name": "2023/24",
+          "element_code": 462491,
+          "start_cost": 40,
+          "end_cost": 40,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "bonus": 0,
+          "bps": 0,
+          "influence": "0.0",
+          "creativity": "0.0",
+          "threat": "0.0",
+          "ict_index": "0.0",
+          "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "tackles": 0,
+          "defensive_contribution": 0,
+          "starts": 0
         }
       ]
     },

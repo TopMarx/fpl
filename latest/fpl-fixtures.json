@@ -51712,7 +51712,7 @@
   {
     "code": 2645339,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 145,
     "kickoff_time": "2026-12-12T15:00:00Z",
@@ -52082,7 +52082,7 @@
   {
     "code": 2645341,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 147,
     "kickoff_time": "2026-12-12T15:00:00Z",
@@ -52461,7 +52461,7 @@
   {
     "code": 2645342,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 148,
     "kickoff_time": "2026-12-12T15:00:00Z",
@@ -52782,7 +52782,7 @@
   {
     "code": 2645343,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 149,
     "kickoff_time": "2026-12-12T17:30:00Z",
@@ -53155,7 +53155,7 @@
   {
     "code": 2645335,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 141,
     "kickoff_time": "2026-12-13T14:00:00Z",
@@ -53530,7 +53530,7 @@
   {
     "code": 2645336,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 142,
     "kickoff_time": "2026-12-13T14:00:00Z",
@@ -53894,7 +53894,7 @@
   {
     "code": 2645344,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 150,
     "kickoff_time": "2026-12-13T14:00:00Z",
@@ -54259,7 +54259,7 @@
   {
     "code": 2645337,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 143,
     "kickoff_time": "2026-12-13T16:30:00Z",
@@ -54628,7 +54628,7 @@
   {
     "code": 2645338,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 144,
     "kickoff_time": "2026-12-13T19:00:00Z",
@@ -54981,7 +54981,7 @@
   {
     "code": 2645340,
     "event": 15,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 146,
     "kickoff_time": "2026-12-14T20:00:00Z",

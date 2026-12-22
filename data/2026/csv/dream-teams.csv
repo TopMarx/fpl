@@ -164,14 +164,25 @@ gw,15,8,53,614071,Johan Manzambi,MID,11,False
 gw,15,9,166,517052,Nicolas Jackson,FWD,20,True
 gw,15,10,634,613221,Matias Fernandez-Pardo,FWD,13,False
 gw,15,11,223,231747,Jean-Philippe Mateta,FWD,13,False
-season,,1,572,473284,Konstantinos Tzolakis,GK,84,False
-season,,2,115,465730,Maxim De Cuyper,DEF,91,False
-season,,3,504,610799,Luka Vušković,DEF,89,False
-season,,4,4,226597,Gabriel Magalhães,DEF,82,False
-season,,5,124,60307,Pascal Groß,MID,92,False
-season,,6,366,494595,Florian Wirtz,MID,82,False
-season,,7,68,201658,Marcus Tavernier,MID,81,False
-season,,8,453,201666,Harvey Barnes,MID,80,False
-season,,9,411,223094,Erling Haaland,FWD,101,True
-season,,10,166,517052,Nicolas Jackson,FWD,81,False
-season,,11,79,444102,Evanilson,FWD,80,False
+gw,16,1,109,489639,Bart Verbruggen,GK,8,False
+gw,16,2,115,465730,Maxim De Cuyper,DEF,14,False
+gw,16,3,566,483067,António Silva,DEF,10,False
+gw,16,4,114,204120,Olivier Boscagli,DEF,9,False
+gw,16,5,453,201666,Harvey Barnes,MID,18,True
+gw,16,6,127,514254,Diego Gómez,MID,16,False
+gw,16,7,367,243298,Cody Gakpo,MID,15,False
+gw,16,8,426,141746,Bruno Fernandes,MID,15,False
+gw,16,9,52,653481,Alysson,MID,15,False
+gw,16,10,411,223094,Erling Haaland,FWD,13,False
+gw,16,11,346,177815,Dominic Calvert-Lewin,FWD,11,False
+season,,1,109,489639,Bart Verbruggen,GK,90,False
+season,,2,115,465730,Maxim De Cuyper,DEF,105,False
+season,,3,504,610799,Luka Vušković,DEF,95,False
+season,,4,334,522047,Tarik Muharemović,DEF,85,False
+season,,5,4,226597,Gabriel Magalhães,DEF,85,False
+season,,6,124,60307,Pascal Groß,MID,100,False
+season,,7,453,201666,Harvey Barnes,MID,98,False
+season,,8,127,514254,Diego Gómez,MID,89,False
+season,,9,366,494595,Florian Wirtz,MID,88,False
+season,,10,426,141746,Bruno Fernandes,MID,86,False
+season,,11,411,223094,Erling Haaland,FWD,114,True

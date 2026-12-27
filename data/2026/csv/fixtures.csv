@@ -159,13 +159,13 @@ fpl_id,opta_id,gameweek,team_h_fpl_id,team_h_opta_id,team_h_name,team_h_short_na
 160,2645354,16,20,56,Sunderland,SUN,8,31,Crystal Palace,CRY,2,2,2026-12-20T14:00:00Z,True,True,2,3
 151,2645346,16,1,3,Arsenal,ARS,16,1,Man Utd,MUN,3,2,2026-12-20T16:30:00Z,True,True,2,5
 155,2645349,16,6,8,Chelsea,CHE,2,7,Aston Villa,AVL,0,2,2026-12-21T20:00:00Z,True,True,3,4
-161,2645355,17,2,7,Aston Villa,AVL,13,2,Leeds,LEE,,,2026-12-26T12:30:00Z,False,False,3,3
-164,2645358,17,9,11,Everton,EVE,20,56,Sunderland,SUN,,,2026-12-26T15:00:00Z,False,False,2,3
-165,2645359,17,10,54,Fulham,FUL,5,36,Brighton,BHA,,,2026-12-26T15:00:00Z,False,False,4,2
-167,2645361,17,12,40,Ipswich Town,IPS,4,94,Brentford,BRE,,,2026-12-26T15:00:00Z,False,False,3,2
-170,2645364,17,19,6,Spurs,TOT,3,91,Bournemouth,BOU,,,2026-12-26T15:00:00Z,False,False,3,3
-166,2645360,17,11,88,Hull City,HUL,14,14,Liverpool,LIV,,,2026-12-26T17:30:00Z,False,False,4,3
-169,2645363,17,17,4,Newcastle,NEW,15,43,Man City,MCI,,,2026-12-26T20:00:00Z,False,False,4,3
+161,2645355,17,2,7,Aston Villa,AVL,13,2,Leeds,LEE,2,0,2026-12-26T12:30:00Z,False,True,3,3
+164,2645358,17,9,11,Everton,EVE,20,56,Sunderland,SUN,0,2,2026-12-26T15:00:00Z,False,True,2,3
+165,2645359,17,10,54,Fulham,FUL,5,36,Brighton,BHA,0,4,2026-12-26T15:00:00Z,False,True,4,2
+167,2645361,17,12,40,Ipswich Town,IPS,4,94,Brentford,BRE,0,0,2026-12-26T15:00:00Z,False,True,3,2
+170,2645364,17,19,6,Spurs,TOT,3,91,Bournemouth,BOU,1,0,2026-12-26T15:00:00Z,False,True,3,3
+166,2645360,17,11,88,Hull City,HUL,14,14,Liverpool,LIV,1,1,2026-12-26T17:30:00Z,False,True,4,3
+169,2645363,17,17,4,Newcastle,NEW,15,43,Man City,MCI,1,2,2026-12-26T20:00:00Z,False,True,4,3
 162,2645356,17,7,9,Coventry City,COV,6,8,Chelsea,CHE,,,2026-12-27T14:00:00Z,False,False,3,2
 168,2645362,17,16,1,Man Utd,MUN,18,17,Nott'm Forest,NFO,,,2026-12-27T16:30:00Z,False,False,2,3
 163,2645357,17,8,31,Crystal Palace,CRY,1,3,Arsenal,ARS,,,2026-12-27T19:00:00Z,False,False,4,2
@@ -229,46 +229,46 @@ fpl_id,opta_id,gameweek,team_h_fpl_id,team_h_opta_id,team_h_name,team_h_short_na
 230,2645424,23,19,6,Spurs,TOT,20,56,Sunderland,SUN,,,2027-01-31T14:00:00Z,False,False,2,3
 228,2645422,23,15,43,Man City,MCI,1,3,Arsenal,ARS,,,2027-01-31T16:30:00Z,False,False,4,5
 223,2645417,23,4,94,Brentford,BRE,16,1,Man Utd,MUN,,,2027-02-01T20:00:00Z,False,False,2,4
-231,2645425,24,1,3,Arsenal,ARS,14,14,Liverpool,LIV,,,2027-02-06T15:00:00Z,False,False,4,5
+237,2645431,24,13,2,Leeds,LEE,3,91,Bournemouth,BOU,,,2027-02-05T20:00:00Z,False,False,3,4
+236,2645430,24,12,40,Ipswich Town,IPS,19,6,Spurs,TOT,,,2027-02-06T12:30:00Z,False,False,3,2
 232,2645426,24,5,36,Brighton,BHA,11,88,Hull City,HUL,,,2027-02-06T15:00:00Z,False,False,3,4
 233,2645427,24,8,31,Crystal Palace,CRY,7,9,Coventry City,COV,,,2027-02-06T15:00:00Z,False,False,2,2
-234,2645428,24,9,11,Everton,EVE,17,4,Newcastle,NEW,,,2027-02-06T15:00:00Z,False,False,3,3
-235,2645429,24,10,54,Fulham,FUL,15,43,Man City,MCI,,,2027-02-06T15:00:00Z,False,False,4,2
-236,2645430,24,12,40,Ipswich Town,IPS,19,6,Spurs,TOT,,,2027-02-06T15:00:00Z,False,False,3,2
-237,2645431,24,13,2,Leeds,LEE,3,91,Bournemouth,BOU,,,2027-02-06T15:00:00Z,False,False,3,4
-238,2645432,24,16,1,Man Utd,MUN,6,8,Chelsea,CHE,,,2027-02-06T15:00:00Z,False,False,3,3
 239,2645433,24,18,17,Nott'm Forest,NFO,4,94,Brentford,BRE,,,2027-02-06T15:00:00Z,False,False,3,3
 240,2645434,24,20,56,Sunderland,SUN,2,7,Aston Villa,AVL,,,2027-02-06T15:00:00Z,False,False,3,3
-241,2645435,25,2,7,Aston Villa,AVL,3,91,Bournemouth,BOU,,,2027-02-10T20:00:00Z,False,False,3,3
-242,2645436,25,7,9,Coventry City,COV,14,14,Liverpool,LIV,,,2027-02-10T20:00:00Z,False,False,4,2
-243,2645437,25,8,31,Crystal Palace,CRY,4,94,Brentford,BRE,,,2027-02-10T20:00:00Z,False,False,3,2
-244,2645438,25,9,11,Everton,EVE,13,2,Leeds,LEE,,,2027-02-10T20:00:00Z,False,False,3,3
-245,2645439,25,10,54,Fulham,FUL,18,17,Nott'm Forest,NFO,,,2027-02-10T20:00:00Z,False,False,2,2
-246,2645440,25,11,88,Hull City,HUL,20,56,Sunderland,SUN,,,2027-02-10T20:00:00Z,False,False,2,3
-247,2645441,25,12,40,Ipswich Town,IPS,1,3,Arsenal,ARS,,,2027-02-10T20:00:00Z,False,False,4,2
-248,2645442,25,16,1,Man Utd,MUN,5,36,Brighton,BHA,,,2027-02-10T20:00:00Z,False,False,4,3
-249,2645443,25,17,4,Newcastle,NEW,6,8,Chelsea,CHE,,,2027-02-10T20:00:00Z,False,False,3,3
-250,2645444,25,19,6,Spurs,TOT,15,43,Man City,MCI,,,2027-02-10T20:00:00Z,False,False,4,3
-251,2645446,26,1,3,Arsenal,ARS,10,54,Fulham,FUL,,,2027-02-20T15:00:00Z,False,False,2,5
+238,2645432,24,16,1,Man Utd,MUN,6,8,Chelsea,CHE,,,2027-02-06T17:30:00Z,False,False,3,3
+234,2645428,24,9,11,Everton,EVE,17,4,Newcastle,NEW,,,2027-02-07T14:00:00Z,False,False,3,3
+235,2645429,24,10,54,Fulham,FUL,15,43,Man City,MCI,,,2027-02-07T14:00:00Z,False,False,4,2
+231,2645425,24,1,3,Arsenal,ARS,14,14,Liverpool,LIV,,,2027-02-07T16:30:00Z,False,False,4,5
+241,2645435,25,2,7,Aston Villa,AVL,3,91,Bournemouth,BOU,,,2027-02-09T19:30:00Z,False,False,3,3
+243,2645437,25,8,31,Crystal Palace,CRY,4,94,Brentford,BRE,,,2027-02-09T19:30:00Z,False,False,3,2
+246,2645440,25,11,88,Hull City,HUL,20,56,Sunderland,SUN,,,2027-02-09T19:30:00Z,False,False,2,3
+248,2645442,25,16,1,Man Utd,MUN,5,36,Brighton,BHA,,,2027-02-09T20:15:00Z,False,False,4,3
+242,2645436,25,7,9,Coventry City,COV,14,14,Liverpool,LIV,,,2027-02-10T19:30:00Z,False,False,4,2
+244,2645438,25,9,11,Everton,EVE,13,2,Leeds,LEE,,,2027-02-10T19:30:00Z,False,False,3,3
+245,2645439,25,10,54,Fulham,FUL,18,17,Nott'm Forest,NFO,,,2027-02-10T19:30:00Z,False,False,2,2
+249,2645443,25,17,4,Newcastle,NEW,6,8,Chelsea,CHE,,,2027-02-10T19:30:00Z,False,False,3,3
+250,2645444,25,19,6,Spurs,TOT,15,43,Man City,MCI,,,2027-02-10T20:15:00Z,False,False,4,3
+247,2645441,25,12,40,Ipswich Town,IPS,1,3,Arsenal,ARS,,,2027-02-11T20:00:00Z,False,False,4,2
+251,2645446,26,1,3,Arsenal,ARS,10,54,Fulham,FUL,,,2027-02-20T12:30:00Z,False,False,2,5
 252,2645445,26,3,91,Bournemouth,BOU,8,31,Crystal Palace,CRY,,,2027-02-20T15:00:00Z,False,False,2,3
 253,2645447,26,4,94,Brentford,BRE,7,9,Coventry City,COV,,,2027-02-20T15:00:00Z,False,False,2,4
-254,2645448,26,5,36,Brighton,BHA,19,6,Spurs,TOT,,,2027-02-20T15:00:00Z,False,False,3,4
 255,2645449,26,6,8,Chelsea,CHE,12,40,Ipswich Town,IPS,,,2027-02-20T15:00:00Z,False,False,2,4
 256,2645450,26,13,2,Leeds,LEE,2,7,Aston Villa,AVL,,,2027-02-20T15:00:00Z,False,False,3,4
-257,2645451,26,14,14,Liverpool,LIV,11,88,Hull City,HUL,,,2027-02-20T15:00:00Z,False,False,3,4
-258,2645452,26,15,43,Man City,MCI,17,4,Newcastle,NEW,,,2027-02-20T15:00:00Z,False,False,3,5
-259,2645453,26,18,17,Nott'm Forest,NFO,16,1,Man Utd,MUN,,,2027-02-20T15:00:00Z,False,False,2,3
 260,2645454,26,20,56,Sunderland,SUN,9,11,Everton,EVE,,,2027-02-20T15:00:00Z,False,False,3,3
-261,2645455,27,2,7,Aston Villa,AVL,6,8,Chelsea,CHE,,,2027-02-27T15:00:00Z,False,False,3,3
+258,2645452,26,15,43,Man City,MCI,17,4,Newcastle,NEW,,,2027-02-20T17:30:00Z,False,False,3,5
+257,2645451,26,14,14,Liverpool,LIV,11,88,Hull City,HUL,,,2027-02-21T14:00:00Z,False,False,3,4
+259,2645453,26,18,17,Nott'm Forest,NFO,16,1,Man Utd,MUN,,,2027-02-21T16:30:00Z,False,False,2,3
+254,2645448,26,5,36,Brighton,BHA,19,6,Spurs,TOT,,,2027-02-22T20:00:00Z,False,False,3,4
+265,2645459,27,10,54,Fulham,FUL,13,2,Leeds,LEE,,,2027-02-26T20:00:00Z,False,False,3,2
+266,2645460,27,11,88,Hull City,HUL,15,43,Man City,MCI,,,2027-02-27T12:30:00Z,False,False,4,3
 262,2645456,27,7,9,Coventry City,COV,3,91,Bournemouth,BOU,,,2027-02-27T15:00:00Z,False,False,3,2
 263,2645457,27,8,31,Crystal Palace,CRY,20,56,Sunderland,SUN,,,2027-02-27T15:00:00Z,False,False,2,2
 264,2645458,27,9,11,Everton,EVE,18,17,Nott'm Forest,NFO,,,2027-02-27T15:00:00Z,False,False,2,3
-265,2645459,27,10,54,Fulham,FUL,13,2,Leeds,LEE,,,2027-02-27T15:00:00Z,False,False,3,2
-266,2645460,27,11,88,Hull City,HUL,15,43,Man City,MCI,,,2027-02-27T15:00:00Z,False,False,4,3
 267,2645461,27,12,40,Ipswich Town,IPS,5,36,Brighton,BHA,,,2027-02-27T15:00:00Z,False,False,4,2
-268,2645462,27,16,1,Man Utd,MUN,1,3,Arsenal,ARS,,,2027-02-27T15:00:00Z,False,False,4,3
 269,2645463,27,17,4,Newcastle,NEW,4,94,Brentford,BRE,,,2027-02-27T15:00:00Z,False,False,3,3
-270,2645464,27,19,6,Spurs,TOT,14,14,Liverpool,LIV,,,2027-02-27T15:00:00Z,False,False,4,3
+270,2645464,27,19,6,Spurs,TOT,14,14,Liverpool,LIV,,,2027-02-27T17:30:00Z,False,False,4,3
+261,2645455,27,2,7,Aston Villa,AVL,6,8,Chelsea,CHE,,,2027-02-28T14:00:00Z,False,False,3,3
+268,2645462,27,16,1,Man Utd,MUN,1,3,Arsenal,ARS,,,2027-02-28T16:30:00Z,False,False,4,3
 271,2645466,28,1,3,Arsenal,ARS,8,31,Crystal Palace,CRY,,,2027-03-03T20:00:00Z,False,False,2,5
 272,2645465,28,3,91,Bournemouth,BOU,19,6,Spurs,TOT,,,2027-03-03T20:00:00Z,False,False,3,3
 273,2645467,28,4,94,Brentford,BRE,12,40,Ipswich Town,IPS,,,2027-03-03T20:00:00Z,False,False,2,4

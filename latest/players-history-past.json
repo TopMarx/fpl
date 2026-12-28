@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-22T12:48:34.450659+00:00",
+  "generated_at": "2026-12-28T14:48:46.477540+00:00",
   "players": [
     {
       "fpl_id": 337,
@@ -6008,6 +6008,46 @@
           "tackles": 0,
           "defensive_contribution": 0,
           "starts": 26
+        }
+      ]
+    },
+    {
+      "fpl_id": 691,
+      "opta_id": 643426,
+      "first_name": "Dean",
+      "second_name": "Benamar",
+      "web_name": "Benamar",
+      "known_name": "",
+      "position": "DEF",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 643426,
+          "start_cost": 40,
+          "end_cost": 40,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "bonus": 0,
+          "bps": 0,
+          "influence": "0.0",
+          "creativity": "0.0",
+          "threat": "0.0",
+          "ict_index": "0.0",
+          "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "tackles": 0,
+          "defensive_contribution": 0,
+          "starts": 0
         }
       ]
     },
@@ -64527,6 +64567,46 @@
           "tackles": 0,
           "defensive_contribution": 118,
           "starts": 12
+        }
+      ]
+    },
+    {
+      "fpl_id": 688,
+      "opta_id": 677945,
+      "first_name": "Will",
+      "second_name": "Wright",
+      "web_name": "Wright",
+      "known_name": "",
+      "position": "FWD",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 677945,
+          "start_cost": 45,
+          "end_cost": 45,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "own_goals": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "bonus": 0,
+          "bps": 0,
+          "influence": "0.0",
+          "creativity": "0.0",
+          "threat": "0.0",
+          "ict_index": "0.0",
+          "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "tackles": 0,
+          "defensive_contribution": 0,
+          "starts": 0
         }
       ]
     },

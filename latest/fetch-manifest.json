@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "fetch_type": "active_gw",
-  "last_run": "2026-12-30T02:36:21.923377+00:00",
+  "last_run": "2026-12-31T02:48:40.387315+00:00",
   "current_gw": 18,
-  "expected_count": 214,
-  "fetched_count": 214,
+  "expected_count": 695,
+  "fetched_count": 695,
   "failed_ids": [],
   "completed": true,
   "last_closed_gw": 17,
-  "event_status": "provisional points on 2026-12-29 (final data checks pending — stats may still change)"
+  "event_status": "provisional points on 2026-12-29, 2026-12-30 (final data checks pending — stats may still change)"
 }

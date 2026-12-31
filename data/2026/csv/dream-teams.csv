@@ -186,14 +186,25 @@ gw,17,8,545,577669,Noah Sadiki,MID,10,False
 gw,17,9,165,475168,João Pedro,FWD,17,True
 gw,17,10,411,223094,Erling Haaland,FWD,12,False
 gw,17,11,138,647850,Charalampos Kostoulas,FWD,11,False
-season,,1,109,489639,Bart Verbruggen,GK,97,False
-season,,2,115,465730,Maxim De Cuyper,DEF,115,False
-season,,3,504,610799,Luka Vušković,DEF,103,False
-season,,4,4,226597,Gabriel Magalhães,DEF,87,False
-season,,5,124,60307,Pascal Groß,MID,103,False
-season,,6,453,201666,Harvey Barnes,MID,100,False
-season,,7,426,141746,Bruno Fernandes,MID,92,False
-season,,8,127,514254,Diego Gómez,MID,91,False
-season,,9,366,494595,Florian Wirtz,MID,89,False
-season,,10,411,223094,Erling Haaland,FWD,126,True
-season,,11,166,517052,Nicolas Jackson,FWD,92,False
+gw,18,1,587,106921,Gerónimo Rulli,GK,10,False
+gw,18,2,598,173774,Nico Elvedi,DEF,14,False
+gw,18,3,332,220627,James Justin,DEF,12,False
+gw,18,4,144,482609,Malo Gusto,DEF,10,False
+gw,18,5,388,209036,Marc Guéhi,DEF,10,False
+gw,18,6,366,494595,Florian Wirtz,MID,16,True
+gw,18,7,40,244850,Morgan Rogers,MID,16,False
+gw,18,8,159,486672,Moisés Caicedo,MID,15,False
+gw,18,9,453,201666,Harvey Barnes,MID,15,False
+gw,18,10,45,122806,John McGinn,MID,14,False
+gw,18,11,106,502500,Igor Thiago,FWD,15,False
+season,,1,109,489639,Bart Verbruggen,GK,99,False
+season,,2,115,465730,Maxim De Cuyper,DEF,117,False
+season,,3,504,610799,Luka Vušković,DEF,107,False
+season,,4,334,522047,Tarik Muharemović,DEF,92,False
+season,,5,453,201666,Harvey Barnes,MID,115,False
+season,,6,124,60307,Pascal Groß,MID,108,False
+season,,7,366,494595,Florian Wirtz,MID,105,False
+season,,8,426,141746,Bruno Fernandes,MID,100,False
+season,,9,40,244850,Morgan Rogers,MID,97,False
+season,,10,411,223094,Erling Haaland,FWD,128,True
+season,,11,166,517052,Nicolas Jackson,FWD,94,False

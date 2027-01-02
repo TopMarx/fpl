@@ -179,7 +179,7 @@ fpl_id,opta_id,gameweek,team_h_fpl_id,team_h_opta_id,team_h_name,team_h_short_na
 179,2645373,18,17,4,Newcastle,NEW,18,17,Nott'm Forest,NFO,2,2,2026-12-30T19:30:00Z,True,True,2,3
 171,2645365,18,2,7,Aston Villa,AVL,14,14,Liverpool,LIV,2,5,2026-12-30T20:15:00Z,True,True,4,3
 177,2645371,18,12,40,Ipswich Town,IPS,6,8,Chelsea,CHE,0,4,2026-12-30T20:15:00Z,True,True,3,2
-186,2645380,19,13,2,Leeds,LEE,9,11,Everton,EVE,,,2027-01-01T20:00:00Z,False,False,3,4
+186,2645380,19,13,2,Leeds,LEE,9,11,Everton,EVE,3,1,2027-01-01T20:00:00Z,False,True,3,4
 184,2645378,19,5,36,Brighton,BHA,16,1,Man Utd,MUN,,,2027-01-02T12:30:00Z,False,False,2,4
 181,2645376,19,1,3,Arsenal,ARS,12,40,Ipswich Town,IPS,,,2027-01-02T15:00:00Z,False,False,2,5
 183,2645377,19,4,94,Brentford,BRE,8,31,Crystal Palace,CRY,,,2027-01-02T15:00:00Z,False,False,2,4
